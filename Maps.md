@@ -60,5 +60,5 @@ other objects) from moving where they shouldn't. For example, if you have height
 0, and collision 1, then the block is unpassable from all levels. 
 
 ### Entities
-See the page on [[entities|Entites]].
+See the page on [[entities|Entities]].
 

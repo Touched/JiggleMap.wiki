@@ -7,7 +7,7 @@ to all of them.
 ## Identifiers
 
 All entities have unique identifiers. entity identifiers share the same format
-as [[resource identifiers|Resources]], but they only need to be unique within
+as [[resource identifiers|Resources#identifiers]], but they only need to be unique within
 the context of the map they are on.
 
 You can use entity identifiers to refer to an entity on a map, which is useful
@@ -19,7 +19,7 @@ All entities have a set of coordinates which describe the position of the
 entity. The `x` coordinate specifies the horizontal position of the entity,
 while the `y` coordinate specifies its vertical position. The `z` coordinate
 specifies the height of the entity, with the values corresponding to the values
-in a [[height map|Maps]].
+in a [[height map|Maps#height-map]].
 
 ## Warps
 [[/images/entities/warp.png|Warp Entity]]
